@@ -11,12 +11,6 @@ themeToggle.addEventListener("click", () => {
   themeToggle.querySelector("i").className = next === "dark" ? "fas fa-sun" : "fas fa-moon";
 });
 
-const hamburger = document.getElementById("hamburger");
-const navLinks = document.getElementById("navLinks");
-hamburger.addEventListener("click", () => {
-  navLinks.classList.toggle("active");
-});
-
 // Todo App Logic
 const STORAGE_KEY = "zakaria_todos_v1";
 let todos = JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
